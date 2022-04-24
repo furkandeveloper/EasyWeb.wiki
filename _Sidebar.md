@@ -8,4 +8,3 @@ Topics:
 	- [Api Standards](Api-Standards)
 	- [Model Validation](Model-Validation)
 	- [Swagger](Swagger)
-	- [Api Versioning](Api-Versioning)
