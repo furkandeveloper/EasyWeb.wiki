@@ -4,16 +4,7 @@
 
 Install `EasyWeb.AspNetCore` from [Nuget Package](https://www.nuget.org/packages/EasyWeb.AspNetCore/)
 
-**Step 2 : Configuration**
-
-```csharp
-var builder = WebApplication.CreateBuilder(args);
-
-builder.Services.AddControllersWithViews() // this might be .AddMvc(), .AddControllersWithViews(), or something else which is IMvcBuilder
-    .AddEasyWebCore(); // <-- Add this one.
-```
-
-**Step 3 : Implementation of Controller**
+**Step 2 : Implementation of Controller**
 
 This namespace includes base controllers for api or mvc controllers.
 
@@ -26,7 +17,7 @@ public class YourController : BaseApiController
 }
 ```
 
-**Step 4 : Result**
+**Step 3 : Result**
 
 ```json
 {
