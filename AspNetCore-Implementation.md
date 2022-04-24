@@ -9,7 +9,7 @@ Install `EasyWeb.AspNetCore` from [Nuget Package](https://www.nuget.org/packages
 This namespace includes base controllers for api or mvc controllers.
 
 ```csharp
-using Applyze.Web.AspNetCore;
+using EasyWeb.AspNetCore.Controllers;
 
 public class YourController : BaseApiController
 {
